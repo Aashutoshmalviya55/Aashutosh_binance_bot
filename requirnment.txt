@@ -1,0 +1,4 @@
+python-binance
+os
+logging 
+python-dotenv
